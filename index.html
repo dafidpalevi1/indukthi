@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Agency Empire - Platform Induk Agency TikTok Terdepan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF0050;
+            --primary-dark: #D10042;
+            --secondary: #00F2EA;
+            --accent: #69C9D0;
+            --dark: #0A0A0A;
+            --darker: #050505;
+            --light: #FFFFFF;
+            --gray: #F8F9FA;
+            --gray-dark: #E9ECEF;
+            --text: #212529;
+            --text-light: #6C757D;
+            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            --gradient-dark: linear-gradient(135deg, var(--dark) 0%, #1A1A1A 100%);
+            --gradient-glass: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --shadow-dark: 0 8px 30px rgba(0, 0, 0, 0.12);
+            --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.15);
+            --border-radius: 16px;
+            --border-radius-lg: 24px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 100px 0;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            margin-bottom: 20px;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+        
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+        
+        h2 {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 1.8rem);
+        }
+        
+        p {
+            margin-bottom: 20px;
+            color: var(--text-light);
+            font-size: clamp(1rem, 2vw, 1.1rem);
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 38px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            font-size: 1rem;
+            white-space: nowrap;
+        }
+        
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: 0.6s;
+        }
+        
+        .btn:hover:before {
+            left: 100%;
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .btn-demo {
+            background: var(--secondary);
+            color: var(--dark);
+            font-weight: 700;
+        }
+        
+        .btn-demo:hover {
+            background: #00d9d2;
+            transform: translateY(-5px);
+        }
+        
+        .btn-glass {
+            background: var(--gradient-glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+        
+        .btn-glass:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px;
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: var(--text-light);
+        }
+        
+        /* Header */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            color: var(--text);
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: clamp(1.5rem, 3vw, 1.8rem);
+            font-weight: 800;
+            color: var(--text);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo i {
+            color: var(--primary);
+        }
+        
+        .logo span {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        nav ul li a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+            padding: 8px 0;
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient);
+            transition: width 0.3s;
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: var(--gradient-dark);
+            color: white;
+            padding: 180px 0 120px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 0, 80, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 242, 234, 0.15) 0%, transparent 50%);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+        }
+        
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            color: white;
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+        
+        .hero-title span {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .hero p {
+            font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 40px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+        }
+        
+        .floating-element {
+            position: absolute;
+            background: var(--gradient);
+            border-radius: 50%;
+            opacity: 0.1;
+            animation: float 15s infinite ease-in-out;
+        }
+        
+        .floating-element:nth-child(1) {
+            width: 100px;
+            height: 100px;
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+        
+        .floating-element:nth-child(2) {
+            width: 150px;
+            height: 150px;
+            top: 60%;
+            left: 80%;
+            animation-delay: 2s;
+        }
+        
+        .floating-element:nth-child(3) {
+            width: 70px;
+            height: 70px;
+            top: 80%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+        
+        /* Stats Section */
+        .stats-section {
+            background: var(--gray);
+            text-align: center;
+        }
+        
+        .stats-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 40px 20px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .stat-card i {
+            font-size: clamp(2.5rem, 5vw, 3rem);
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .stat-number {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: clamp(1rem, 2vw, 1.1rem);
+            color: var(--text-light);
+        }
+        
+        /* Features Section */
+        .features {
+            background-color: white;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background-color: var(--gray);
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: all 0.4s ease;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+        
+        .feature-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--gradient);
+            transition: width 0.3s;
+        }
+        
+        .feature-card:hover:before {
+            width: 8px;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2rem;
+            color: white;
+            transition: all 0.4s ease;
+        }
+        
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1) rotate(5deg);
+            border-radius: 25%;
+        }
+        
+        /* Category Sections */
+        .category-section {
+            background: var(--gray);
+        }
+        
+        .category-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .category-tab {
+            padding: 12px 25px;
+            background: white;
+            border: 2px solid transparent;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow);
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
+        }
+        
+        .category-tab.active {
+            background: var(--gradient);
+            color: white;
+            border-color: var(--primary);
+        }
+        
+        .category-tab:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .category-content {
+            display: none;
+        }
+        
+        .category-content.active {
+            display: block;
+        }
+        
+        .features-category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .feature-item {
+            background: white;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .feature-item i {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        /* Packages Section */
+        .packages {
+            position: relative;
+            background: var(--gray);
+        }
+        
+        .packages-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .package-card {
+            background-color: white;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            width: 100%;
+            max-width: 500px;
+            transition: all 0.4s ease;
+            position: relative;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        .package-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .package-badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background: var(--secondary);
+            color: var(--dark);
+            padding: 8px 40px;
+            font-weight: 700;
+            transform: rotate(45deg);
+            box-shadow: var(--shadow);
+            font-size: 0.9rem;
+        }
+        
+        .package-header {
+            background: var(--gradient-dark);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .package-price {
+            font-size: clamp(2.5rem, 5vw, 3rem);
+            font-weight: 800;
+            margin: 15px 0;
+        }
+        
+        .package-period {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        .package-features {
+            padding: 40px 30px;
+            max-height: 600px;
+            overflow-y: auto;
+        }
+        
+        .package-features::-webkit-scrollbar {
+            width: 6px;
+        }
+        
+        .package-features::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        
+        .package-features::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+        
+        .package-features ul {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+        
+        .package-features ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--gray-dark);
+            position: relative;
+            padding-left: 35px;
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+        }
+        
+        .package-features ul li:before {
+            content: "✓";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        .package-features ul li.disabled {
+            color: #ccc;
+        }
+        
+        .package-features ul li.disabled:before {
+            content: "✕";
+            color: #ccc;
+        }
+        
+        .feature-category {
+            font-weight: 700;
+            color: var(--primary);
+            margin-top: 20px;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid var(--gray-dark);
+        }
+        
+        .package-button {
+            text-align: center;
+            padding: 0 30px 40px;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background: var(--gradient-dark);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .testimonials:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 70%, rgba(255, 0, 80, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(0, 242, 234, 0.1) 0%, transparent 50%);
+        }
+        
+        .testimonials h2 {
+            color: white;
+        }
+        
+        .testimonials .section-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .testimonial {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 50px;
+            border-radius: var(--border-radius-lg);
+            margin: 20px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            position: relative;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        .testimonial-text:before, .testimonial-text:after {
+            content: '"';
+            font-size: 3rem;
+            color: var(--secondary);
+            position: absolute;
+            opacity: 0.7;
+            line-height: 1;
+        }
+        
+        .testimonial-text:before {
+            top: -20px;
+            left: -10px;
+        }
+        
+        .testimonial-text:after {
+            bottom: -40px;
+            right: -10px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+            font-size: 1.2rem;
+        }
+        
+        .author-info {
+            text-align: left;
+        }
+        
+        .testimonial-author-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: white;
+        }
+        
+        .testimonial-author-role {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+        }
+        
+        /* CTA Section */
+        .cta {
+            background: var(--gradient);
+            color: white;
+            text-align: center;
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 25% 25%, rgba(255,255,255,0.1) 0%, transparent 50%),
+                radial-gradient(circle at 75% 75%, rgba(255,255,255,0.1) 0%, transparent 50%);
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .cta h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            max-width: 700px;
+            margin: 0 auto 40px;
+            color: rgba(255, 255, 255, 0.95);
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--darker);
+            color: white;
+            padding: 80px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-column h3 {
+            margin-bottom: 25px;
+            color: var(--secondary);
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--primary);
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-column ul li a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-size: 1.2rem;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--primary);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1100px) {
+            h1, .hero-title {
+                font-size: 3rem;
+            }
+            
+            h2 {
+                font-size: 2.3rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            section {
+                padding: 80px 0;
+            }
+            
+            h1, .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            nav ul {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                background: var(--gradient-dark);
+                flex-direction: column;
+                padding: 100px 20px 20px;
+                text-align: center;
+                gap: 25px;
+                z-index: 999;
+            }
+            
+            nav ul.active {
+                display: flex;
+            }
+            
+            nav ul li a {
+                font-size: 1.2rem;
+                color: white;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .packages-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .floating-element {
+                display: none;
+            }
+            
+            .package-features {
+                max-height: 400px;
+            }
+            
+            .testimonial {
+                padding: 30px 20px;
+            }
+            
+            .category-tabs {
+                gap: 10px;
+            }
+            
+            .category-tab {
+                padding: 10px 15px;
+                font-size: 0.9rem;
+            }
+            
+            .feature-item {
+                padding: 15px;
+            }
+            
+            .feature-item i {
+                width: 35px;
+                height: 35px;
+                font-size: 1rem;
+            }
+            
+            .footer-content {
+                gap: 30px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1, .hero-title {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .feature-card, .testimonial, .package-card {
+                padding: 30px 20px;
+            }
+            
+            .btn {
+                padding: 14px 30px;
+                font-size: 0.9rem;
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .hero-buttons {
+                gap: 15px;
+            }
+            
+            .category-tabs {
+                gap: 8px;
+            }
+            
+            .category-tab {
+                padding: 8px 12px;
+                font-size: 0.8rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 15px;
+            }
+            
+            .stat-card {
+                padding: 20px 10px;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .features-category-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .package-header {
+                padding: 30px 20px;
+            }
+            
+            .package-features {
+                padding: 30px 20px;
+            }
+            
+            .package-button {
+                padding: 0 20px 30px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fab fa-tiktok"></i>
+                TikTok<span>Empire</span>
+            </a>
+            <nav>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#features">Fitur Platform</a></li>
+                    <li><a href="#packages">Paket Induk Agency</a></li>
+                    <li><a href="#testimonials">Testimoni</a></li>
+                    <li><a href="#contact" class="btn">Konsultasi Gratis</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1 class="hero-title">Platform <span>Induk Agency TikTok</span> Terlengkap</h1>
+                <p>Kelola semua aspek bisnis TikTok agency Anda dalam satu platform terintegrasi dengan 30+ fitur canggih untuk pertumbuhan maksimal.</p>
+                <div class="hero-buttons">
+                    <a href="#packages" class="btn btn-demo">
+                        <i class="fas fa-crown"></i>
+                        Lihat Paket Lengkap
+                    </a>
+                    <a href="#features" class="btn btn-glass">
+                        <i class="fas fa-star"></i>
+                        Jelajahi Semua Fitur
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section" id="stats">
+        <div class="container">
+            <h2>Platform dengan Fitur Terlengkap</h2>
+            <p class="section-subtitle">Lebih dari 30 fitur canggih untuk mengelola seluruh ekosistem TikTok agency Anda</p>
+            
+            <div class="stats-container">
+                <div class="stats-grid">
+                    <div class="stat-card fade-in">
+                        <i class="fas fa-layer-group"></i>
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">Fitur Terintegrasi</div>
+                    </div>
+                    <div class="stat-card fade-in">
+                        <i class="fas fa-rocket"></i>
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Induk Agency Aktif</div>
+                    </div>
+                    <div class="stat-card fade-in">
+                        <i class="fas fa-chart-line"></i>
+                        <div class="stat-number">300%</div>
+                        <div class="stat-label">Rata-rata Pertumbuhan</div>
+                    </div>
+                    <div class="stat-card fade-in">
+                        <i class="fas fa-users"></i>
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Creator Terkelola</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Category Section -->
+    <section class="category-section" id="features">
+        <div class="container">
+            <h2>Fitur Backstage Tikok Lengkap</h2>
+            <p class="section-subtitle">Jelajahi semua fitur canggih yang akan mengoptimalkan operasional induk agency TikTok Anda</p>
+            
+            <div class="category-tabs">
+                <div class="category-tab active" data-category="workspace">Ruang Kerja</div>
+                <div class="category-tab" data-category="creator">Kreator</div>
+                <div class="category-tab" data-category="operations">Operasi</div>
+                <div class="category-tab" data-category="revenue">Pendapatan</div>
+                <div class="category-tab" data-category="violation">Pelanggaran</div>
+                <div class="category-tab" data-category="academy">Akademi</div>
+                <div class="category-tab" data-category="data">Data</div>
+                <div class="category-tab" data-category="administration">Administrasi</div>
+            </div>
+            
+            <div class="category-content active" id="workspace-content">
+                <div class="features-category-grid">
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <div>
+                            <h4>Metrik Inti</h4>
+                            <p>Dashboard metrik performa utama agency</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-bullseye"></i>
+                        <div>
+                            <h4>Target Bonus</h4>
+                            <p>Setting dan tracking target bonus kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <h4>Kinerja Agen</h4>
+                            <p>Analisis performa keseluruhan agency</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-sync-alt"></i>
+                        <div>
+                            <h4>Pembaruan Kreator</h4>
+                            <p>Update data kreator real-time</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-clipboard-list"></i>
+                        <div>
+                            <h4>Rencana Dasar</h4>
+                            <p>Perencanaan strategi dasar agency</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="creator-content">
+                <div class="features-category-grid">
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-users-cog"></i>
+                        <div>
+                            <h4>Kelola Kreator</h4>
+                            <p>Manajemen profil dan aktivitas seluruh kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-search"></i>
+                        <div>
+                            <h4>Cari Bakat Kreator</h4>
+                            <p>Sistem pencarian dan rekrutmen talent baru</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-comment-dots"></i>
+                        <div>
+                            <h4>Pesan Instan</h4>
+                            <p>Komunikasi real-time dengan seluruh kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Undangan</h4>
+                            <p>Sistem pengiriman undangan otomatis</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-handshake"></i>
+                        <div>
+                            <h4>Kelola Hubungan</h4>
+                            <p>Manajemen relasi dengan brand dan partner</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-broadcast-tower"></i>
+                        <div>
+                            <h4>LIVE Sekarang</h4>
+                            <p>Monitoring LIVE session kreator real-time</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-clipboard-check"></i>
+                        <div>
+                            <h4>Kreator untuk Ditinjau</h4>
+                            <p>Monitoring kreator yang perlu review</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h4>Challenge Kelulusan</h4>
+                            <p>Sistem evaluasi kelulusan kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <div>
+                            <h4>Riwayat Pelanggaran</h4>
+                            <p>Tracking history pelanggaran kreator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="operations-content">
+                <div class="features-category-grid">
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <h4>Aktivitas</h4>
+                            <p>Monitoring aktivitas harian kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-star"></i>
+                        <div>
+                            <h4>Pesona</h4>
+                            <p>Analisis engagement dan daya tarik kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-bullhorn"></i>
+                        <div>
+                            <h4>Promosi</h4>
+                            <p>Manajemen campaign promosi kreator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="revenue-content">
+                <div class="features-category-grid">
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-tasks"></i>
+                        <div>
+                            <h4>Tugas (Pendapatan)</h4>
+                            <p>Manajemen tugas dan tracking pendapatan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="violation-content">
+                <div class="features-category-grid">
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-heartbeat"></i>
+                        <div>
+                            <h4>Skor Kesehatan</h4>
+                            <p>Health score akun kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-ban"></i>
+                        <div>
+                            <h4>Hasil Pelanggaran</h4>
+                            <p>Detail hasil investigasi pelanggaran</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <div>
+                            <h4>Pelanggaran Konten</h4>
+                            <p>Monitoring pelanggaran konten kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-flag"></i>
+                        <div>
+                            <h4>Laporan Pelanggaran</h4>
+                            <p>Sistem pelaporan pelanggaran</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-gavel"></i>
+                        <div>
+                            <h4>Banding atas Pelanggaran</h4>
+                            <p>Proses banding untuk pelanggaran</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="academy-content">
+                <div class="features-category-grid">
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h4>Kursus</h4>
+                            <p>Materi pembelajaran untuk kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-question-circle"></i>
+                        <div>
+                            <h4>Kuis</h4>
+                            <p>Assessment dan evaluasi kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-clipboard-list"></i>
+                        <div>
+                            <h4>Rencana Dasar</h4>
+                            <p>Kurikulum dasar untuk kreator baru</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="data-content">
+                <div class="features-category-grid">
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-chart-bar"></i>
+                        <div>
+                            <h4>Analitik Kreator Baru</h4>
+                            <p>Analisis performa kreator baru</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-database"></i>
+                        <div>
+                            <h4>Data Kreator</h4>
+                            <p>Database lengkap profil kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h4>Data Grup</h4>
+                            <p>Analisis data performa grup kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-building"></i>
+                        <div>
+                            <h4>Data Agensi</h4>
+                            <p>Data lengkap performa agensi</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-broadcast-tower"></i>
+                        <div>
+                            <h4>Laporan LIVE</h4>
+                            <p>Analisis mendalam sesi LIVE</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="category-content" id="administration-content">
+                <div class="features-category-grid">
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-sitemap"></i>
+                        <div>
+                            <h4>Manajemen Organisasi</h4>
+                            <p>Struktur organisasi agency</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-user-shield"></i>
+                        <div>
+                            <h4>Akses Manajer</h4>
+                            <p>Manajemen akses level manajer</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <div>
+                            <h4>Kinerja Manajer</h4>
+                            <p>Tracking performa tim manajemen</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-desktop"></i>
+                        <div>
+                            <h4>Pengaturan Tampilan Ruang Kerja</h4>
+                            <p>Kustomisasi workspace</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <div>
+                            <h4>Pelunasan</h4>
+                            <p>Sistem pembayaran dan settlement</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-file-contract"></i>
+                        <div>
+                            <h4>Kontrak</h4>
+                            <p>Manajemen kontrak kreator</p>
+                        </div>
+                    </div>
+                    <div class="feature-item fade-in">
+                        <i class="fas fa-comments"></i>
+                        <div>
+                            <h4>Kelola Pesan Instan</h4>
+                            <p>Manajemen komunikasi internal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages" id="packages">
+        <div class="container">
+            <h2>Paket Pembuatan Induk Agency TikTok</h2>
+            <p class="section-subtitle">Pilih paket yang sesuai dengan kebutuhan bisnis Anda. Semua paket termasuk akses ke 30+ fitur platform lengkap.</p>
+            
+            <div class="packages-container">
+                <!-- Paket Non-PT -->
+                <div class="package-card fade-in">
+                    <div class="package-header">
+                        <h3>Induk Agency (Non-PT)</h3>
+                        <div class="package-price">Rp 10.000.000</div>
+                        <p class="package-period">One-time setup + 6 bulan platform</p>
+                        <p>Untuk entrepreneur yang ingin membangun induk agency tanpa badan hukum PT</p>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <div class="feature-category">Fitur Utama</div>
+                            <li>Akses ke 30+ fitur platform lengkap</li>
+                            <li>Dashboard metrik performa utama</li>
+                            <li>Manajemen hingga 50 kreator</li>
+                            <li>Analitik dan pelaporan dasar</li>
+                            <li>Support teknis 6 bulan</li>
+                            
+                            <div class="feature-category">Administrasi</div>
+                            <li>Manajemen Organisasi Dasar</li>
+                            <li>Akses Manajer Terbatas (2 user)</li>
+                            <li>Kinerja Manajer</li>
+                            <li>Pengaturan Tampilan Ruang Kerja</li>
+                            <li>Pelunasan Dasar</li>
+                            <li>Kontrak Dasar</li>
+                            <li>Kelola Pesan Instan</li>
+                        </ul>
+                    </div>
+                    <div class="package-button">
+                        <a href="#contact" class="btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Pilih Paket Non-PT
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Paket PT -->
+                <div class="package-card fade-in">
+                    <div class="package-badge">REKOMENDASI</div>
+                    <div class="package-header">
+                        <h3>Induk Agency (Dengan PT)</h3>
+                        <div class="package-price">Rp 12.000.000</div>
+                        <div class="package-period">One-time setup + 6 bulan platform</div>
+                        <p>Solusi komprehensif dengan badan hukum PT untuk keamanan bisnis</p>
+                    </div>
+                    <div class="package-features">
+                        <ul>
+                            <div class="feature-category">Fitur Utama</div>
+                            <li>Akses ke 30+ fitur platform lengkap</li>
+                            <li>Dashboard metrik performa utama</li>
+                            <li>Manajemen hingga 100 kreator</li>
+                            <li>Analitik dan pelaporan lanjutan</li>
+                            <li>Support teknis 12 bulan</li>
+                            
+                            <div class="feature-category">Administrasi</div>
+                            <li>Manajemen Organisasi Lengkap</li>
+                            <li>Akses Manajer Unlimited (5 user)</li>
+                            <li>Kinerja Manajer Advanced</li>
+                            <li>Pengaturan Tampilan Ruang Kerja Custom</li>
+                            <li>Pelunasan Advanced</li>
+                            <li>Kontrak Lengkap + Legal PT</li>
+                            <li>Kelola Pesan Instan Advanced</li>
+                            
+                            <div class="feature-category">Bonus PT</div>
+                            <li>Pendirian Badan Hukum PT</li>
+                            <li>Dokumen Legal Lengkap</li>
+                            <li>Konsultasi Hukum 3 Bulan</li>
+                            <li>Perlindungan Aset Bisnis</li>
+                        </ul>
+                    </div>
+                    <div class="package-button">
+                        <a href="#contact" class="btn">
+                            <i class="fas fa-crown"></i>
+                            Pilih Paket PT
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>Testimoni Pemilik Induk Agency</h2>
+            <p class="section-subtitle">Dengarkan pengalaman langsung dari founder yang telah berhasil membangun empire agency TikTok dengan platform kami.</p>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial fade-in">
+                    <p class="testimonial-text">Saya memilih paket dengan PT dan sangat puas dengan hasilnya. Selain mendapatkan platform lengkap dengan 30+ fitur, saya juga dapat perlindungan hukum yang membuat bisnis lebih aman. Dalam 6 bulan, agency saya sudah memiliki 25 kreator aktif dan revenue stabil.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AS</div>
+                        <div class="author-info">
+                            <div class="testimonial-author-name">Andi Surya</div>
+                            <div class="testimonial-author-role">Founder, StarTik Agency</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2>Siap Bangun Agency Anda di Tiktok?</h2>
+                <p>Jadwalkan konsultasi strategis gratis dengan expert kami. Dapatkan blueprint pembuatan induk agency TikTok yang customized untuk visi bisnis Anda, termasuk akses ke 30+ fitur platform lengkap.</p>
+                <a href="https://wa.me/6281234567890?text=Halo,%20saya%20tertarik%20dengan%20layanan%20pembuatan%20induk%20agency%20TikTok%20dengan%2030%2B%20fitur%20lengkap" class="btn btn-glass">
+                    <i class="fab fa-whatsapp"></i>
+                    Jadwalkan Konsultasi Gratis
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>THI Agency</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8);">Platform terdepan untuk pembuatan dan pengembangan induk agency TikTok dengan 30+ fitur terintegrasi dan ekosistem lengkap.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Paket Induk Agency</h3>
+                    <ul>
+                        <li><a href="#packages"><i class="fas fa-chevron-right"></i> Paket Non-PT (Rp 10 Jt)</a></li>
+                        <li><a href="#packages"><i class="fas fa-chevron-right"></i> Paket Dengan PT (Rp 12 Jt)</a></li>
+                        <li><a href="#features"><i class="fas fa-chevron-right"></i> 30+ Fitur Platform</a></li>
+                        <li><a href="#features"><i class="fas fa-chevron-right"></i> Manajemen Kreator</a></li>
+                        <li><a href="#features"><i class="fas fa-chevron-right"></i> Analitik & Data</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Kontak</h3>
+                    <ul>
+                        <li><a href="mailto:thiagency@gmail.com"><i class="fas fa-envelope"></i> thiagency@gmail.com</a></li>
+                        <li><a href="tel:+622112345678"><i class="fas fa-phone"></i> (021) 1234-5678</a></li>
+                        <li><a href="https://wa.me/6281234567890"><i class="fab fa-whatsapp"></i> 0812-3456-7890</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Bekasi</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 THI Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('nav ul').classList.toggle('active');
+            this.querySelector('i').classList.toggle('fa-bars');
+            this.querySelector('i').classList.toggle('fa-times');
+        });
+        
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu after clicking
+                    document.querySelector('nav ul').classList.remove('active');
+                    document.querySelector('.mobile-menu i').classList.add('fa-bars');
+                    document.querySelector('.mobile-menu i').classList.remove('fa-times');
+                }
+            });
+        });
+        
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if(window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+                header.style.backdropFilter = 'blur(20px)';
+            } else {
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+        
+        // Category Tabs
+        document.querySelectorAll('.category-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                // Remove active class from all tabs and contents
+                document.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.category-content').forEach(c => c.classList.remove('active'));
+                
+                // Add active class to clicked tab
+                this.classList.add('active');
+                
+                // Show corresponding content
+                const category = this.getAttribute('data-category');
+                document.getElementById(`${category}-content`).classList.add('active');
+            });
+        });
+        
+        // Fade in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = () => {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        };
+        
+        // Set initial state for fade elements
+        fadeElements.forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(30px)';
+            element.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        });
+        
+        window.addEventListener('scroll', fadeInOnScroll);
+        // Trigger once on load
+        window.addEventListener('load', fadeInOnScroll);
+        
+        // Add floating elements dynamically
+        document.addEventListener('DOMContentLoaded', function() {
+            const floatingContainer = document.querySelector('.floating-elements');
+            for (let i = 0; i < 5; i++) {
+                const element = document.createElement('div');
+                element.classList.add('floating-element');
+                element.style.width = `${Math.random() * 100 + 50}px`;
+                element.style.height = element.style.width;
+                element.style.top = `${Math.random() * 100}%`;
+                element.style.left = `${Math.random() * 100}%`;
+                element.style.animationDelay = `${Math.random() * 5}s`;
+                floatingContainer.appendChild(element);
+            }
+        });
+    </script>
+</body>
+</html>
