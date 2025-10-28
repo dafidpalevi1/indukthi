@@ -565,10 +565,28 @@
             box-shadow: var(--shadow-hover);
         }
         
+        /* PERBAIKAN: Badge rekomendasi yang tidak tertutup */
         .package-badge {
             position: absolute;
             top: 20px;
-            right: -30px;
+            right: 20px; /* Diubah dari -30px menjadi 20px */
+            background: var(--secondary);
+            color: var(--dark);
+            padding: 8px 20px; /* Padding disesuaikan */
+            font-weight: 700;
+            border-radius: 50px; /* Menggunakan border-radius bukan rotate */
+            box-shadow: var(--shadow);
+            font-size: 0.9rem;
+            z-index: 10;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Alternatif badge dengan bentuk ribbon */
+        .package-badge.ribbon {
+            position: absolute;
+            top: 15px;
+            right: -25px;
             background: var(--secondary);
             color: var(--dark);
             padding: 8px 40px;
@@ -576,6 +594,7 @@
             transform: rotate(45deg);
             box-shadow: var(--shadow);
             font-size: 0.9rem;
+            z-index: 10;
         }
         
         .package-header {
@@ -583,6 +602,7 @@
             color: white;
             padding: 40px 30px;
             text-align: center;
+            position: relative;
         }
         
         /* PERBAIKAN: Font size untuk nominal harga di HP */
@@ -666,6 +686,93 @@
         .package-button {
             text-align: center;
             padding: 0 30px 40px;
+        }
+        
+        /* Documents Section */
+        .documents {
+            background-color: white;
+        }
+        
+        .documents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .document-card {
+            background-color: var(--gray);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+        
+        .document-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--gradient);
+            transition: width 0.3s;
+        }
+        
+        .document-card:hover:before {
+            width: 8px;
+        }
+        
+        .document-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .document-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            color: white;
+            transition: all 0.4s ease;
+        }
+        
+        .document-card:hover .document-icon {
+            transform: scale(1.1) rotate(5deg);
+            border-radius: 25%;
+        }
+        
+        .document-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .document-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            position: relative;
+            padding-left: 25px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .document-list li:before {
+            content: "✓";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        .document-list li:last-child {
+            border-bottom: none;
         }
         
         /* Testimonials */
@@ -983,6 +1090,21 @@
                 padding: 30px 20px;
             }
             
+            /* PERBAIKAN: Badge untuk mobile */
+            .package-badge {
+                right: 15px;
+                top: 15px;
+                padding: 6px 15px;
+                font-size: 0.8rem;
+            }
+            
+            .package-badge.ribbon {
+                right: -25px;
+                top: 10px;
+                padding: 6px 30px;
+                font-size: 0.8rem;
+            }
+            
             /* PERBAIKAN: Font size lebih besar untuk nominal di mobile */
             .package-price {
                 font-size: 2.5rem; /* Ukuran tetap untuk mobile */
@@ -1025,6 +1147,14 @@
                 font-size: 1rem;
             }
             
+            .documents-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .document-card {
+                padding: 25px;
+            }
+            
             .footer-content {
                 gap: 30px;
             }
@@ -1049,6 +1179,21 @@
             
             .package-header {
                 padding: 25px 15px;
+            }
+            
+            /* PERBAIKAN: Badge untuk layar sangat kecil */
+            .package-badge {
+                right: 10px;
+                top: 10px;
+                padding: 5px 12px;
+                font-size: 0.75rem;
+            }
+            
+            .package-badge.ribbon {
+                right: -20px;
+                top: 8px;
+                padding: 5px 25px;
+                font-size: 0.75rem;
             }
             
             /* PERBAIKAN: Font size lebih besar untuk layar sangat kecil */
@@ -1107,6 +1252,10 @@
                 padding: 0 15px 25px;
             }
             
+            .document-card {
+                padding: 20px 15px;
+            }
+            
             .footer-content {
                 grid-template-columns: 1fr;
             }
@@ -1124,6 +1273,13 @@
             
             .package-header h3 {
                 font-size: 1.3rem;
+            }
+            
+            .package-badge {
+                right: 8px;
+                top: 8px;
+                padding: 4px 10px;
+                font-size: 0.7rem;
             }
         }
     </style>
@@ -1144,6 +1300,7 @@
                     <li><a href="#home">Beranda</a></li>
                     <li><a href="#features">Fitur Platform</a></li>
                     <li><a href="#packages">Paket Induk Agency</a></li>
+                    <li><a href="#documents">Syarat Dokumen</a></li>
                     <li><a href="#testimonials">Testimoni</a></li>
                     <li><a href="#contact" class="btn">Konsultasi Gratis</a></li>
                 </ul>
@@ -1554,18 +1711,23 @@
                             <div class="feature-category">Fitur Utama</div>
                             <li>Akses ke 30+ fitur platform lengkap</li>
                             <li>Dashboard metrik performa utama</li>
-                            <li>Manajemen hingga 50 kreator</li>
+                            <li>Manajemen kreator</li>
                             <li>Analitik dan pelaporan dasar</li>
                             <li>Support teknis 6 bulan</li>
                             
                             <div class="feature-category">Administrasi</div>
                             <li>Manajemen Organisasi Dasar</li>
-                            <li>Akses Manajer Terbatas (2 user)</li>
+                            <li>Akses Manajer</li>
                             <li>Kinerja Manajer</li>
                             <li>Pengaturan Tampilan Ruang Kerja</li>
                             <li>Pelunasan Dasar</li>
                             <li>Kontrak Dasar</li>
                             <li>Kelola Pesan Instan</li>
+
+                            <div class="feature-category">Harus Memiliki Kode KBLI Seperti Ini</div>
+                            <li>74909</li>  
+                            <li>90090</li>
+                            <li>70209</li>
                         </ul>
                     </div>
                     <div class="package-button">
@@ -1576,9 +1738,13 @@
                     </div>
                 </div>
                 
-                <!-- Paket PT -->
+                <!-- Paket PT - DENGAN BADGE YANG SUDAH DIPERBAIKI -->
                 <div class="package-card fade-in">
+                    <!-- PERBAIKAN: Badge yang tidak tertutup -->
                     <div class="package-badge">REKOMENDASI</div>
+                    <!-- Alternatif: Jika ingin bentuk ribbon, ganti dengan class berikut -->
+                    <!-- <div class="package-badge ribbon">REKOMENDASI</div> -->
+                    
                     <div class="package-header">
                         <h3>Induk Agency (Dengan PT)</h3>
                         <div class="package-price">Rp 12.000.000</div>
@@ -1590,13 +1756,13 @@
                             <div class="feature-category">Fitur Utama</div>
                             <li>Akses ke 30+ fitur platform lengkap</li>
                             <li>Dashboard metrik performa utama</li>
-                            <li>Manajemen hingga 100 kreator</li>
+                            <li>Manajemen kreator</li>
                             <li>Analitik dan pelaporan lanjutan</li>
                             <li>Support teknis 12 bulan</li>
                             
                             <div class="feature-category">Administrasi</div>
                             <li>Manajemen Organisasi Lengkap</li>
-                            <li>Akses Manajer Unlimited (5 user)</li>
+                            <li>Akses Manajer</li>
                             <li>Kinerja Manajer Advanced</li>
                             <li>Pengaturan Tampilan Ruang Kerja Custom</li>
                             <li>Pelunasan Advanced</li>
@@ -1608,6 +1774,11 @@
                             <li>Dokumen Legal Lengkap</li>
                             <li>Konsultasi Hukum 3 Bulan</li>
                             <li>Perlindungan Aset Bisnis</li>
+
+                            <div class="feature-category">Kode KBLI Terdaftar di PT</div>
+                            <li>74909</li>  
+                            <li>90090</li>
+                            <li>70209</li>
                         </ul>
                     </div>
                     <div class="package-button">
@@ -1620,6 +1791,8 @@
             </div>
         </div>
     </section>
+
+   
 
     <!-- Testimonials Section -->
     <section class="testimonials" id="testimonials">
